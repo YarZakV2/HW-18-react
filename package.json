@@ -3,9 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-
-  "homepage": "https://YarZakV2.github.io/HW-17-react",
-
+  "homepage": "https://YarZakV2.github.io/HW-18-react",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -14,13 +12,11 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
-
   "dependencies": {
     "nanoid": "^5.1.15",
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
   },
-
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/react": "^19.2.14",
